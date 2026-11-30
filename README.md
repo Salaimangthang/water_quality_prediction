@@ -3,7 +3,7 @@
 An interactive Streamlit web app for testing and exploring water quality, built from two
 machine-learning projects: surface water (California) and groundwater (United States).
 
-Live app: (https://waterqualityprediction-project.streamlit.app/)
+Live app: [StreamlitApp](https://waterqualityprediction-project.streamlit.app/)
 
 ## Features
 - Surface water: enter pH, conductivity and temperature to estimate the probability of low
