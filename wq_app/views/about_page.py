@@ -5,10 +5,10 @@ from core import ui
 
 # ---- EDIT THESE PLACEHOLDERS -------------------------------------------------
 DEVELOPER = {
-    "Name": "[Developer Name]",
-    "Email": "[developer.email@university.edu]",
-    "University": "[University Name]",
-    "Class Year": "[Class Year, e.g. 2027]",
+    "Name": "Peter Ling Mang",
+    "Email": "peterlingmang@parami.edu.mm / peterlingmang@gmail.com",
+    "University": "Parami University",
+    "Class Year": "[Class of 2027]",
     "Project Title": "Interactive Water Quality Prediction and Analysis Web Application",
 }
 # ------------------------------------------------------------------------------
