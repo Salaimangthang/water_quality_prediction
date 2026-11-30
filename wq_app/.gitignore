@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+# raw datasets are too large for GitHub; keep them outside the repository
+All_GWQ_Data_1_61km_From_OW.csv
+resultphyschem.csv

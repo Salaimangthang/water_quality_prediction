@@ -1,0 +1,121 @@
+{
+ "best_model": "Random Forest",
+ "cv_f1": {
+  "Logistic Regression": 0.6229819033323103,
+  "KNN": 0.634731908093946,
+  "Decision Tree": 0.8816023202951826,
+  "Random Forest": 0.8893123297647689
+ },
+ "n_samples": 10937,
+ "n_watersheds": 417,
+ "class_counts": {
+  "Exceeds": 4719,
+  "Acceptable": 4509,
+  "Marginal": 1709
+ },
+ "missing_pct": {
+  "pH": 0.0,
+  "log_SC": 0.0,
+  "Temp_C": 32.0,
+  "log_depth": 20.5,
+  "log_hole_depth": 41.1,
+  "lat": 0.0,
+  "lon": 0.0
+ },
+ "report": {
+  "Acceptable": {
+   "precision": 0.9733637747336378,
+   "recall": 0.9383712399119589,
+   "f1-score": 0.9555472543892417,
+   "support": 1363.0
+  },
+  "Exceeds": {
+   "precision": 0.9869528619528619,
+   "recall": 0.9436619718309859,
+   "f1-score": 0.9648220530754988,
+   "support": 2485.0
+  },
+  "Marginal": {
+   "precision": 0.690406976744186,
+   "recall": 0.8962264150943396,
+   "f1-score": 0.7799671592775042,
+   "support": 530.0
+  },
+  "accuracy": 0.9362722704431247,
+  "macro avg": {
+   "precision": 0.8835745378102287,
+   "recall": 0.9260865422790948,
+   "f1-score": 0.9001121555807483,
+   "support": 4378.0
+  },
+  "weighted avg": {
+   "precision": 0.9468223811304771,
+   "recall": 0.9362722704431247,
+   "f1-score": 0.9395560310740585,
+   "support": 4378.0
+  }
+ },
+ "train_f1": 0.9598374909232769,
+ "test_f1": 0.9001121555807483,
+ "test_accuracy": 0.9362722704431247,
+ "roc_auc": 0.9873370554315638,
+ "confusion": {
+  "labels": [
+   "Acceptable",
+   "Marginal",
+   "Exceeds"
+  ],
+  "matrix": [
+   [
+    1279,
+    82,
+    2
+   ],
+   [
+    26,
+    475,
+    29
+   ],
+   [
+    9,
+    131,
+    2345
+   ]
+  ]
+ },
+ "importance": {
+  "pH": 0.17932029068765215,
+  "log_SC": 0.5795759602065872,
+  "Temp_C": 0.020240992398440353,
+  "log_depth": 0.03609599625062245,
+  "log_hole_depth": 0.034749503169162546,
+  "lat": 0.07141151795718095,
+  "lon": 0.0649671498650646,
+  "missingindicator_Temp_C": 0.007492885758634471,
+  "missingindicator_log_depth": 0.002226193973911924,
+  "missingindicator_log_hole_depth": 0.003919509732743461
+ },
+ "rule_vs_ml": {
+  "n": 3581,
+  "rule_accuracy": 0.970678581401843,
+  "rule_f1": 0.9579686091242422,
+  "ml_accuracy": 0.9357721306897515,
+  "ml_f1": 0.9086854948736814,
+  "agreement": 0.9427534208321697
+ },
+ "clusters": {
+  "silhouette": {
+   "2": 0.41450119513591727,
+   "3": 0.31582845496496753,
+   "4": 0.2835772522235785,
+   "5": 0.29707584757671274,
+   "6": 0.31588830924440703
+  },
+  "k": 2,
+  "n_clustered": 7570,
+  "pca_variance": [
+   0.4372740021137291,
+   0.33171326843070625
+  ]
+ }
+}
