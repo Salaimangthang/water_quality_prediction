@@ -3,7 +3,7 @@
 An interactive Streamlit web app for testing and exploring water quality, built from two
 machine-learning projects: surface water (California) and groundwater (United States).
 
-Live app: [your-app-name].streamlit.app  <!— add after deploying —>
+Live app: water_quality_prediction.streamlit.app  <!— add after deploying —>
 
 ## Features
 - Surface water: enter pH, conductivity and temperature to estimate the probability of low
@@ -40,4 +40,4 @@ data/, models/  processed data and trained models
 prepare_data.py regenerates data/ and models/ from the raw CSVs
 
 ## Author
-[Your Name] · [University] · [Class Year] · [email]
+Peter Ling Mang · Parami University · Class of 2027 · peterlingmang@parami.edu.mm
